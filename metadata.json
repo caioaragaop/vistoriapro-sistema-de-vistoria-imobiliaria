@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VistoriaPro - Sistema de Vistoria Imobiliária",
+  "description": "Aplicativo profissional para vistoria de imóveis com geração automática de relatórios técnicos em PDF e assistência por IA para descrições periciais.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
